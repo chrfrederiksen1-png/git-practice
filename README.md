@@ -1,4 +1,6 @@
 # git-practice
 
 
-Det her er en med fejl test 1
+
+Det her nu virker det? er en test 1 jeg ændrer 
+
